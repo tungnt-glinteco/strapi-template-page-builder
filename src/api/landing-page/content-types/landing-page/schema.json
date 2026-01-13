@@ -1,0 +1,53 @@
+{
+  "kind": "singleType",
+  "collectionName": "landing_pages",
+  "info": {
+    "singularName": "landing-page",
+    "pluralName": "landing-pages",
+    "displayName": "Trang chủ",
+    "description": "Content for the homepage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.hero-v1",
+        "blocks.features",
+        "blocks.testimonial",
+        "blocks.pricing",
+        "blocks.cta",
+        "blocks.banner",
+        "blocks.contact",
+        "blocks.content",
+        "blocks.map",
+        "blocks.list",
+        "blocks.bundles",
+        "blocks.cart",
+        "blocks.faq",
+        "blocks.featured",
+        "blocks.header-v1",
+        "blocks.instagram",
+        "blocks.product-detail",
+        "blocks.product-list",
+        "blocks.side-cart",
+        "blocks.sticky-top-bar",
+        "blocks.subscribe-newsletter",
+        "blocks.benefits-trust"
+      ]
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    },
+    "template": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::page-builder.template"
+    }
+  }
+}

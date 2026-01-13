@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_blocks_dev_process_sections",
+  "info": {
+    "displayName": "DevProcessSection",
+    "icon": "arrowUp"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "devProcess": {
+      "type": "component",
+      "component": "elements.dev-process-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

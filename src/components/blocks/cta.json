@@ -1,0 +1,48 @@
+{
+  "collectionName": "components_blocks_ctas",
+  "info": {
+    "displayName": "CTA",
+    "icon": "cursor",
+    "description": "Call to action banner"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    },
+    "iconTagName": {
+      "type": "string"
+    },
+    "iconPosition": {
+      "type": "enumeration",
+      "default": "none",
+      "enum": [
+        "none",
+        "right",
+        "left"
+      ]
+    },
+    "variant": {
+      "type": "enumeration",
+      "default": "default",
+      "enum": [
+        "default",
+        "destructive",
+        "outline",
+        "secondary",
+        "ghost",
+        "link",
+        "blackyellow"
+      ]
+    }
+  }
+}

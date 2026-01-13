@@ -1,0 +1,10 @@
+{
+  "name": "strapi-template-page-builder",
+  "version": "1.0.0",
+  "keywords": [
+    "strapi-template"
+  ],
+  "dependencies": {
+    "@bigfatpanda1994/strapi-page-builder": "^1.2.6"
+  }
+}

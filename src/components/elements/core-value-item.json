@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_elements_core_value_items",
+  "info": {
+    "displayName": "CoreValueItem",
+    "icon": "cloud"
+  },
+  "options": {},
+  "attributes": {
+    "badgeImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

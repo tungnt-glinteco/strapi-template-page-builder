@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_blocks_product_sizes",
+  "info": {
+    "displayName": "productSize",
+    "icon": "crop"
+  },
+  "options": {},
+  "attributes": {
+    "mouth": {
+      "type": "string"
+    },
+    "base": {
+      "type": "string"
+    },
+    "height": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string",
+      "default": "mm"
+    }
+  },
+  "config": {}
+}

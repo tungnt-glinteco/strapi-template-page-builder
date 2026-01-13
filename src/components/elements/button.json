@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_elements_buttons",
+  "info": {
+    "displayName": "Button",
+    "icon": "cursor",
+    "description": "A button component with icon support"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    },
+    "href": {
+      "type": "string",
+      "required": true
+    },
+    "isExternal": {
+      "type": "boolean",
+      "default": false
+    },
+    "variant": {
+      "type": "enumeration",
+      "enum": ["primary", "secondary", "outline", "blackyellow"],
+      "default": "primary"
+    },
+    "iconPosition": {
+      "type": "enumeration",
+      "enum": ["none", "left", "right"],
+      "default": "none"
+    },
+    "iconTagName": {
+      "type": "string"
+    }
+  }
+}

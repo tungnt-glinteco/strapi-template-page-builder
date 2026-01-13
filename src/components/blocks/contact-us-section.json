@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_blocks_contact_us_sections",
+  "info": {
+    "displayName": "contact-us-section",
+    "icon": "write"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "bgImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "ctaButton": {
+      "type": "component",
+      "component": "blocks.cta",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,63 @@
+{
+  "collectionName": "components_blocks_heroes_v1",
+  "info": {
+    "displayName": "Hero V1",
+    "icon": "crown",
+    "description": "Hero section V1"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "bgImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "bgVideo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "files",
+        "videos"
+      ]
+    },
+    "variant": {
+      "type": "enumeration",
+      "default": "center",
+      "enum": [
+        "center",
+        "right",
+        "left"
+      ]
+    },
+    "styles": {
+      "type": "component",
+      "component": "elements.style-config",
+      "repeatable": false
+    },
+    "ctaButton": {
+      "type": "component",
+      "component": "elements.button",
+      "repeatable": false
+    },
+    "height": {
+      "type": "integer"
+    },
+    "isOverlay": {
+      "type": "enumeration",
+      "enum": [
+        "true",
+        "false"
+      ]
+    }
+  }
+}

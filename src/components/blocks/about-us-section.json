@@ -1,0 +1,48 @@
+{
+  "collectionName": "components_blocks_about_us_sections",
+  "info": {
+    "displayName": "about-us-section",
+    "icon": "user"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "bgImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "text"
+    },
+    "experienceYears": {
+      "type": "string"
+    },
+    "employeesCount": {
+      "type": "string"
+    },
+    "trustedPartnersCount": {
+      "type": "string"
+    },
+    "ctaButton": {
+      "type": "component",
+      "component": "blocks.cta",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

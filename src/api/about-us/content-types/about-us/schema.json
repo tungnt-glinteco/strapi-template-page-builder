@@ -1,0 +1,55 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_uses",
+  "info": {
+    "singularName": "about-us",
+    "pluralName": "about-uses",
+    "displayName": "Về chúng tôi"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "devProcessSection": {
+      "type": "component",
+      "component": "blocks.dev-process-section",
+      "repeatable": false
+    },
+    "visionMissionSection": {
+      "type": "component",
+      "component": "blocks.vision-mission-section",
+      "repeatable": false
+    },
+    "coreValuesSection": {
+      "type": "component",
+      "component": "elements.core-value-item",
+      "repeatable": true
+    },
+    "manufacturingCapacitySection": {
+      "type": "component",
+      "component": "blocks.manufacturing-capacity-section",
+      "repeatable": false
+    },
+    "leadershipSection": {
+      "type": "component",
+      "component": "elements.human-resource-item",
+      "repeatable": true
+    },
+    "managementBoardSection": {
+      "type": "component",
+      "component": "elements.human-resource-item",
+      "repeatable": true
+    }
+  }
+}

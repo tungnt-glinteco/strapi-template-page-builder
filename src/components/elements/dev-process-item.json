@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_elements_dev_process_items",
+  "info": {
+    "displayName": "DevProcessItem",
+    "icon": "clock"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

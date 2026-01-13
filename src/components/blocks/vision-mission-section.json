@@ -1,0 +1,64 @@
+{
+  "collectionName": "components_blocks_vision_mission_sections",
+  "info": {
+    "displayName": "VisionMissionSection"
+  },
+  "options": {},
+  "attributes": {
+    "visionTitle": {
+      "type": "string",
+      "default": "Tầm nhìn"
+    },
+    "visionDescription": {
+      "type": "text"
+    },
+    "missionTitle": {
+      "type": "string",
+      "default": "Sứ mệnh"
+    },
+    "missionDescription": {
+      "type": "text"
+    },
+    "missionImageDesktop": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "visionImageDesktop": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "missionImageMobile": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "visionImageMobile": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

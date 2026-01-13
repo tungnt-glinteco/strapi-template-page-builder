@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_blocks_headers_v1",
+  "info": {
+    "displayName": "Header V1",
+    "icon": "layout",
+    "description": "Header section V1"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "component",
+      "component": "elements.logo",
+      "repeatable": false
+    },
+    "links": {
+      "type": "component",
+      "component": "elements.link",
+      "repeatable": true
+    },
+    "variant": {
+      "type": "enumeration",
+      "default": "default",
+      "enum": ["default", "centered", "minimal"]
+    },
+    "rightLinks": {
+      "type": "component",
+      "component": "elements.link",
+      "repeatable": true
+    },
+    "ctaButton": {
+      "type": "component",
+      "component": "elements.button",
+      "repeatable": false
+    }
+  }
+}

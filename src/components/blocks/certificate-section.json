@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_blocks_certificate_sections",
+  "info": {
+    "displayName": "certificate-section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "bgImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "ctaButton": {
+      "type": "component",
+      "component": "blocks.cta",
+      "repeatable": false
+    },
+    "badges": {
+      "type": "component",
+      "component": "elements.logo",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
